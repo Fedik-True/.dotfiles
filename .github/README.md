@@ -33,3 +33,5 @@ config config status.showUntrackedFiles no
 ```
 
 Change the name and e-mail in `.gitconfig` before you use it, otherwise you'll be committing as me.
+
+What the rest of the setup looks like (Arch, Hyprland, my keys) is on [my portfolio](https://kukucafrederik.netlify.app/en/#setup).
